@@ -81,6 +81,7 @@ export type OwnApp = {
   highlights: string[];
   tech: string[];
   playStore: string;
+  appStore?: string;
   productPage: string;
   /** Companion web app, if any. */
   webTool?: string;
@@ -100,6 +101,7 @@ export const OWN_APPS: OwnApp[] = [
     ],
     tech: ['React Native', 'Expo', 'TypeScript', 'Supabase', 'RevenueCat', 'AdMob'],
     playStore: 'https://play.google.com/store/apps/details?id=dev.nexusdigitallabs.odova',
+    appStore: 'https://apps.apple.com/app/odova-fuel-car-care/id6830453917',
     productPage: '/odova/',
     webTool: '/tools/fuel-tracker/',
   },

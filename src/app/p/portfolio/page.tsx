@@ -171,6 +171,7 @@ export default function PrivatePortfolioPage() {
                 </p>
                 <div className="flex flex-wrap gap-4">
                   <StoreLink href={app.playStore} label="Google Play" />
+                  {app.appStore ? <StoreLink href={app.appStore} label="App Store" /> : null}
                   <StoreLink href={app.productPage} label="Details" />
                   {app.webTool ? <StoreLink href={app.webTool} label="Web tool" /> : null}
                 </div>
