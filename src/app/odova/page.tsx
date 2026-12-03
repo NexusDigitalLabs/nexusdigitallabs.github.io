@@ -7,10 +7,13 @@ import { odovaPlayUrl } from '@/lib/odova-app';
 const PATH = '/odova/';
 const TITLE = 'Odova — Fuel and Maintenance Tracker for Your Vehicles';
 const DESCRIPTION =
-  'Log fill-ups, see your real fuel economy and cost per km, and get maintenance reminders by date or odometer. Free on Android with an optional one-time Pro.';
+  'Log fill-ups, see your real fuel economy and cost per km, and get maintenance reminders by date or odometer. Free on Android and iPhone with an optional one-time Pro.';
 
 /** The live Play Store listing, tagged so Play Console shows installs from this page. */
 const PLAY_URL = odovaPlayUrl('odova_page');
+
+/** The live App Store listing. */
+const APP_STORE_URL = 'https://apps.apple.com/app/odova-fuel-car-care/id6830453917';
 
 export const metadata = pageMetadata({
   title: TITLE,
@@ -21,13 +24,14 @@ export const metadata = pageMetadata({
     'Odova',
     'fuel tracker app',
     'fuel consumption tracker Android',
+    'fuel tracker iPhone',
     'mileage tracker',
     'car maintenance reminder app',
     'fuel economy calculator',
     'vehicle expense tracker',
   ],
   ogTitle: 'Odova — know what your car really costs to run',
-  ogDescription: 'Fill-ups, real fuel economy and maintenance reminders for every vehicle. Free on Android.',
+  ogDescription: 'Fill-ups, real fuel economy and maintenance reminders for every vehicle. Free on Android and iPhone.',
 });
 
 const SCREENS = [
@@ -126,7 +130,7 @@ const FAQ = [
   },
   {
     q: 'Is there an iPhone version?',
-    a: 'Not yet. Odova is on Android for now.',
+    a: 'Yes. Odova is on the App Store for iPhone and on Google Play for Android.',
   },
 ];
 
@@ -138,7 +142,7 @@ const jsonLd = [
     url: `${SITE_URL}${PATH}`,
     description: DESCRIPTION,
     applicationCategory: 'UtilitiesApplication',
-    operatingSystem: 'Android',
+    operatingSystem: 'Android, iOS',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
     downloadUrl: PLAY_URL,
     installUrl: PLAY_URL,
@@ -185,6 +189,18 @@ function PlayButton() {
   );
 }
 
+function AppStoreButton() {
+  return (
+    <a
+      href={APP_STORE_URL}
+      className="odova-chip inline-flex items-center text-sm font-semibold px-5 h-[53px] rounded-xl no-underline"
+      aria-label="Get Odova on the App Store"
+    >
+      Download on the App Store
+    </a>
+  );
+}
+
 export default function OdovaPage() {
   return (
     <>
@@ -198,7 +214,7 @@ export default function OdovaPage() {
           <div>
             <p className="inline-flex items-center gap-2 text-xs font-semibold tracking-widest odova-accent uppercase mb-5">
               <span className="odova-dot w-1.5 h-1.5 rounded-full" aria-hidden="true" />
-              Android · Free, with a one-time Pro
+              Android · iPhone · Free, with a one-time Pro
             </p>
             <div className="flex items-center gap-4 mb-6">
               {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -214,6 +230,7 @@ export default function OdovaPage() {
             </p>
             <div className="flex flex-wrap items-center gap-4">
               <PlayButton />
+              <AppStoreButton />
               <a href="#how-it-works" className="text-sm font-medium text-slate-300 hover:text-white no-underline">
                 See how it works
               </a>
@@ -404,8 +421,9 @@ export default function OdovaPage() {
               </div>
             ))}
           </div>
-          <div className="mt-10 flex justify-center">
+          <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
             <PlayButton />
+            <AppStoreButton />
           </div>
         </div>
       </section>
