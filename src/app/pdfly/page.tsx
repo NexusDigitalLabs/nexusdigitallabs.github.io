@@ -11,6 +11,9 @@ const DESCRIPTION =
 /** The live Play Store listing. Set to null to show a "coming soon" pill instead. */
 const PLAY_URL: string | null = 'https://play.google.com/store/apps/details?id=dev.nexusdigitallabs.pdfly';
 
+/** The live App Store listing. */
+const APP_STORE_URL = 'https://apps.apple.com/app/pdfly-pdf-compress-merge/id6830687078';
+
 export const metadata = pageMetadata({
   title: TITLE,
   absoluteTitle: true,
@@ -92,7 +95,7 @@ const jsonLd = [
     url: `${SITE_URL}${PATH}`,
     description: DESCRIPTION,
     applicationCategory: 'UtilitiesApplication',
-    operatingSystem: 'Android',
+    operatingSystem: 'Android, iOS',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
     ...(PLAY_URL ? { downloadUrl: PLAY_URL, installUrl: PLAY_URL } : {}),
     featureList: FEATURES.map((f) => f.title),
@@ -152,7 +155,7 @@ export default function PdflyPage() {
           <div>
             <p className="inline-flex items-center gap-2 text-xs font-semibold tracking-widest pdfly-accent uppercase mb-5">
               <span className="pdfly-dot w-1.5 h-1.5 rounded-full" aria-hidden="true" />
-              Android · Free
+              Android · iPhone · Free
             </p>
             <div className="flex items-center gap-4 mb-6">
               {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -168,12 +171,13 @@ export default function PdflyPage() {
             </p>
             <div className="flex flex-wrap items-center gap-4">
               <PlayButton />
-              <span
-                className="pdfly-chip inline-flex items-center text-sm font-semibold px-5 h-[53px] rounded-xl"
-                role="status"
+              <a
+                href={APP_STORE_URL}
+                className="pdfly-chip inline-flex items-center text-sm font-semibold px-5 h-[53px] rounded-xl no-underline"
+                aria-label="Get PDFly on the App Store"
               >
-                iPhone · coming soon
-              </span>
+                Download on the App Store
+              </a>
               <a href="#how-it-works" className="text-sm font-medium text-slate-300 hover:text-white no-underline">
                 See how it works
               </a>
