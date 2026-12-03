@@ -16,6 +16,12 @@ describe('OdovaAppPrompt', () => {
     expect(link.getAttribute('href')).toContain('fuel_tracker_vehicles');
   });
 
+  it('also links to the App Store listing', () => {
+    render(<OdovaAppPrompt feature="vehicles" onClose={() => {}} />);
+    const link = screen.getByRole('link', { name: /app store/i });
+    expect(link.getAttribute('href')).toContain('apps.apple.com/app/odova-fuel-car-care/id6830453917');
+  });
+
   it('explains CSV export and tags the install source separately', () => {
     render(<OdovaAppPrompt feature="export" onClose={() => {}} />);
     expect(screen.getByRole('dialog')).toHaveAccessibleName(/csv export/i);

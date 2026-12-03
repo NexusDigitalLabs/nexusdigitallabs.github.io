@@ -12,4 +12,11 @@ describe('AndroidAppBanner', () => {
     expect(link).toHaveAttribute('target', '_blank');
     expect(link).toHaveAttribute('rel', expect.stringContaining('noopener'));
   });
+
+  it('links to the Odova App Store listing', () => {
+    render(<AndroidAppBanner />);
+    const link = screen.getByRole('link', { name: /app store/i });
+    expect(link.getAttribute('href')).toContain('apps.apple.com/app/odova-fuel-car-care/id6830453917');
+    expect(link).toHaveAttribute('rel', expect.stringContaining('noopener'));
+  });
 });

@@ -89,15 +89,15 @@ export default function FuelTrackerPage() {
             },
             {
               q: 'Can I track more than one vehicle?',
-              a: 'The web tracker covers one vehicle, the same as the free plan in the Odova app. Odova Pro in the Android app adds unlimited vehicles, maintenance reminders and CSV export; your garage loads there with the same sync code.',
+              a: 'The web tracker covers one vehicle, the same as the free plan in the Odova app. Odova Pro in the app adds unlimited vehicles, maintenance reminders and CSV export; your garage loads there with the same sync code.',
             },
             {
-              q: 'Is there an Android app?',
-              a: 'Yes — Odova is the Fuel Tracker as an Android app, available on Google Play. It uses the same garage data: open the app, choose "Have a Code", and enter your sync code (or sign in if you linked the garage to your account) and your vehicles, fill-ups and reminders appear on your phone.',
+              q: 'Is there a phone app?',
+              a: 'Yes — Odova is the Fuel Tracker as a phone app, on Google Play for Android and the App Store for iPhone. It uses the same garage data: open the app, choose "Have a Code", and enter your sync code (or sign in if you linked the garage to your account) and your vehicles, fill-ups and reminders appear on your phone.',
             },
             {
               q: 'Can I export my data?',
-              a: 'CSV export is part of Odova Pro in the Android app. It exports every vehicle\'s fill-ups and reminders and works with Excel and Google Sheets. Your garage loads in the app with the same sync code.',
+              a: 'CSV export is part of Odova Pro in the Odova app. It exports every vehicle\'s fill-ups and reminders and works with Excel and Google Sheets. Your garage loads in the app with the same sync code.',
             },
           ].map(({ q, a }) => (
             <div key={q} style={{ marginBottom: '1.5rem' }}>

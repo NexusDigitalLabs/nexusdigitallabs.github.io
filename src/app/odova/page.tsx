@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { Bell, Car, Check, Fuel, Gauge, Globe, ShieldCheck, Sparkles, TrendingUp } from 'lucide-react';
 import ScrollReveal from '@/components/ScrollReveal';
 import { pageMetadata, SITE_URL } from '@/lib/seo';
-import { odovaPlayUrl } from '@/lib/odova-app';
+import { ODOVA_APP_STORE_URL, odovaPlayUrl } from '@/lib/odova-app';
 
 const PATH = '/odova/';
 const TITLE = 'Odova — Fuel and Maintenance Tracker for Your Vehicles';
@@ -13,7 +13,7 @@ const DESCRIPTION =
 const PLAY_URL = odovaPlayUrl('odova_page');
 
 /** The live App Store listing. */
-const APP_STORE_URL = 'https://apps.apple.com/app/odova-fuel-car-care/id6830453917';
+const APP_STORE_URL = ODOVA_APP_STORE_URL;
 
 export const metadata = pageMetadata({
   title: TITLE,
