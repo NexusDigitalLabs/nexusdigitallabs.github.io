@@ -71,7 +71,7 @@ export const FEATURED_WORK: FeaturedProject[] = [
 export const PROOF_STATS = [
   { value: '13+', label: 'Years shipping mobile' },
   { value: '60+', label: 'Store releases led' },
-  { value: '3', label: 'Own apps live on Google Play' },
+  { value: '4', label: 'Own apps live in the stores' },
 ] as const;
 
 export type OwnApp = {
@@ -85,6 +85,11 @@ export type OwnApp = {
   productPage: string;
   /** Companion web app, if any. */
   webTool?: string;
+  /** App icon and one phone screenshot, served from /public. */
+  icon: string;
+  screenshot: string;
+  /** Brand accent for dark and light site themes. */
+  accent: { dark: string; light: string };
 };
 
 /** Apps I designed, built, and published end-to-end under Nexus Digital Labs. */
@@ -104,6 +109,9 @@ export const OWN_APPS: OwnApp[] = [
     appStore: 'https://apps.apple.com/app/odova-fuel-car-care/id6830453917',
     productPage: '/odova/',
     webTool: '/tools/fuel-tracker/',
+    icon: '/odova/odova-icon.png',
+    screenshot: '/odova/01-dashboard.jpg',
+    accent: { dark: '#7FA2FF', light: '#2F5BD7' },
   },
   {
     name: 'Mentto',
@@ -118,6 +126,9 @@ export const OWN_APPS: OwnApp[] = [
     tech: ['React Native', 'Expo Router', 'TypeScript', 'SQLite', 'RevenueCat', 'Reanimated'],
     playStore: 'https://play.google.com/store/apps/details?id=app.nexusdigitallabs.mentto',
     productPage: '/mentto/',
+    icon: '/mentto/mentto-icon.png',
+    screenshot: '/mentto/01-today.jpg',
+    accent: { dark: '#818CF8', light: '#4338CA' },
   },
   {
     name: 'Huffle',
@@ -132,6 +143,27 @@ export const OWN_APPS: OwnApp[] = [
     tech: ['React Native', 'Expo', 'TypeScript', 'SQLite', 'Zustand', 'SVG animation'],
     playStore: 'https://play.google.com/store/apps/details?id=app.nexusdigitallabs.huffle',
     productPage: '/huffle/',
+    icon: '/huffle/huffle-icon.png',
+    screenshot: '/huffle/01-home.jpg',
+    accent: { dark: '#F4A261', light: '#C2410C' },
+  },
+  {
+    name: 'PDFly',
+    tagline: 'Private PDF toolbox',
+    blurb:
+      'Compress, merge and split PDFs, or turn photos into a PDF — all on the phone, with no uploads and no account.',
+    highlights: [
+      'Fully on-device: no backend, works offline, files never leave the phone',
+      'Renders pages through each platform’s native PDF engine, then rebuilds them to compress, merge and split',
+      'Ad-supported with Google’s consent form and the iPhone tracking prompt',
+    ],
+    tech: ['Flutter', 'Dart', 'Material 3', 'pdf · printing', 'AdMob', 'UMP consent'],
+    playStore: 'https://play.google.com/store/apps/details?id=dev.nexusdigitallabs.pdfly',
+    appStore: 'https://apps.apple.com/app/pdfly-pdf-compress-merge/id6830687078',
+    productPage: '/pdfly/',
+    icon: '/pdfly/pdfly-icon.png',
+    screenshot: '/pdfly/01-home.jpg',
+    accent: { dark: '#A78BFA', light: '#6D28D9' },
   },
 ];
 
