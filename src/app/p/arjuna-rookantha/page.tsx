@@ -575,11 +575,6 @@ export default function ArjunaRookanthaPage() {
                   {SITE_NAME}
                 </a>
               </p>
-              <p className="mt-1.5 text-xs tracking-wide">
-                <a href="/contact/" className={quietLink}>
-                  Looking for a website like this? Get in touch
-                </a>
-              </p>
             </div>
           </div>
         </Reveal>

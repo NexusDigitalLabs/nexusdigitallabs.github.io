@@ -82,9 +82,6 @@ export default function PrivatePortfolioPage() {
             <p className="text-xs font-semibold tracking-[0.18em] uppercase text-amber-500">
               {PROFILE.eyebrow}
             </p>
-            <span className="text-xs font-semibold tracking-wide uppercase text-emerald-400 border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-1">
-              {PROFILE.availability}
-            </span>
           </div>
           <h1 className="text-4xl sm:text-5xl font-light tracking-tight leading-tight mb-3">
             {CONTACT.name}
@@ -96,12 +93,6 @@ export default function PrivatePortfolioPage() {
             {PROFILE.valueLine}
           </p>
           <div className="flex flex-wrap items-center gap-4">
-            <a
-              href={`mailto:${CONTACT.email}?subject=${encodeURIComponent('Freelance / contract inquiry')}`}
-              className="inline-flex items-center justify-center px-5 py-2.5 text-sm font-bold tracking-[0.08em] uppercase bg-amber-500 text-slate-950 hover:bg-amber-400 transition-colors"
-            >
-              Hire me
-            </a>
             <ContactIcons />
           </div>
           <dl className="mt-10 grid grid-cols-3 gap-4 border-t border-[var(--ndl-border)] pt-6 max-w-xl">
@@ -309,22 +300,6 @@ export default function PrivatePortfolioPage() {
           </ul>
         </section>
 
-        {/* Hire CTA */}
-        <section className="border-t border-[var(--ndl-border)] pt-12">
-          <SectionLabel>Let&apos;s work together</SectionLabel>
-          <p className="text-base text-slate-400 font-light leading-relaxed mb-6 max-w-xl">
-            {PROFILE.hireNote}
-          </p>
-          <div className="flex flex-wrap items-center gap-4">
-            <a
-              href={`mailto:${CONTACT.email}?subject=${encodeURIComponent('Freelance / contract inquiry')}`}
-              className="inline-flex items-center justify-center px-5 py-2.5 text-sm font-bold tracking-[0.08em] uppercase bg-amber-500 text-slate-950 hover:bg-amber-400 transition-colors"
-            >
-              Email me
-            </a>
-            <ContactIcons />
-          </div>
-        </section>
       </div>
     </main>
   );

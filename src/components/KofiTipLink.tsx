@@ -146,7 +146,7 @@ function FloatingTipJar({
     return () => window.removeEventListener(CONSENT_CHANGED_EVENT, handleChange);
   }, []);
 
-  // Hide on private portfolio / hire routes under /p/, inside FreelanceOS, and on app pages (/huffle)
+  // Hide on private portfolio routes under /p/, inside FreelanceOS, and on app pages (/huffle)
   if (pathname?.startsWith('/p/') || isAppPath(pathname) || hidesSitePromos(pathname)) return null;
   if (consentPending) return null;
 

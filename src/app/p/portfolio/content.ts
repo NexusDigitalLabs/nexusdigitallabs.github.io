@@ -1,4 +1,4 @@
-/** Private portfolio / hire profile data. Do not import from catalogs/sitemap. */
+/** Private portfolio profile data. Do not import from catalogs/sitemap. */
 
 export const CONTACT = {
   name: 'Dilan Fernando',
@@ -7,14 +7,11 @@ export const CONTACT = {
   linkedInUrl: 'https://www.linkedin.com/in/dilan-fernando-92413463/',
 } as const;
 
-/** Hero framing for recruiters and freelance clients. */
+/** Hero framing. */
 export const PROFILE = {
   eyebrow: 'Portfolio',
-  availability: 'Open to freelance & contract',
   valueLine:
     'I help startups and product teams ship Android, iOS, and cross-platform apps — from MVP to store release — with clear architecture and fast iteration. I also build and run my own products, so I think like an owner, not just an engineer.',
-  hireNote:
-    'Available for freelance and contract engagements: new builds, rewrites, tech leadership, and production support.',
 } as const;
 
 export const SUMMARY = [
@@ -36,7 +33,7 @@ export type FeaturedProject = {
   stores: StoreLinks;
 };
 
-/** Proof for hire profile — live products with store links. */
+/** Proof for portfolio — live products with store links. */
 export const FEATURED_WORK: FeaturedProject[] = [
   {
     name: 'LetsBridge: Connect',
@@ -247,7 +244,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
   },
 ];
 
-/** Short quotes for the hire-profile page (names hidden in UI). */
+/** Short quotes for the portfolio page (names hidden in UI). */
 export const FEATURED_RECOMMENDATIONS: Recommendation[] = [
   {
     name: 'Chathuraka Waas',
