@@ -160,7 +160,7 @@ export default function PrivatePortfolioPage() {
           <SectionLabel>Apps I built &amp; ship</SectionLabel>
           <p className="text-base text-slate-400 font-light leading-relaxed mb-8 max-w-2xl">
             Designed, built and published end-to-end under Nexus Digital Labs — product, UX,
-            code, monetisation and Play Store releases.
+            code, monetisation and Play Store and App Store releases.
           </p>
           <div className="space-y-4">
             {OWN_APPS.map((app) => (
