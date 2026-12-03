@@ -71,6 +71,21 @@ function StoreLink({ href, label }: { href: string; label: string }) {
   );
 }
 
+const STORE_BADGES = {
+  play: { src: '/badges/google-play-badge.png', alt: 'Get it on Google Play', width: 135 },
+  apple: { src: '/badges/app-store-badge.svg', alt: 'Download on the App Store', width: 120 },
+} as const;
+
+function StoreBadge({ href, store }: { href: string; store: keyof typeof STORE_BADGES }) {
+  const badge = STORE_BADGES[store];
+  return (
+    <a href={href} target="_blank" rel="noopener noreferrer" className="inline-flex leading-none">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={badge.src} alt={badge.alt} width={badge.width} height={40} className="block h-10 w-auto" />
+    </a>
+  );
+}
+
 export default function PrivatePortfolioPage() {
   return (
     <main className="min-h-screen bg-[var(--ndl-bg)] text-[var(--ndl-text)]">
@@ -169,9 +184,9 @@ export default function PrivatePortfolioPage() {
                 <p className="text-xs leading-relaxed text-slate-500 mb-4">
                   {app.tech.join(' · ')}
                 </p>
-                <div className="flex flex-wrap gap-4">
-                  <StoreLink href={app.playStore} label="Google Play" />
-                  {app.appStore ? <StoreLink href={app.appStore} label="App Store" /> : null}
+                <div className="flex flex-wrap items-center gap-x-4 gap-y-3">
+                  <StoreBadge href={app.playStore} store="play" />
+                  {app.appStore ? <StoreBadge href={app.appStore} store="apple" /> : null}
                   <StoreLink href={app.productPage} label="Details" />
                   {app.webTool ? <StoreLink href={app.webTool} label="Web tool" /> : null}
                 </div>
@@ -206,12 +221,12 @@ export default function PrivatePortfolioPage() {
                 <p className="text-xs leading-relaxed text-slate-500 mb-4">
                   {project.tech.join(' · ')}
                 </p>
-                <div className="flex flex-wrap gap-4">
+                <div className="flex flex-wrap items-center gap-x-4 gap-y-3">
                   {project.stores.playStore ? (
-                    <StoreLink href={project.stores.playStore} label="Google Play" />
+                    <StoreBadge href={project.stores.playStore} store="play" />
                   ) : null}
                   {project.stores.appStore ? (
-                    <StoreLink href={project.stores.appStore} label="App Store" />
+                    <StoreBadge href={project.stores.appStore} store="apple" />
                   ) : null}
                 </div>
               </article>
