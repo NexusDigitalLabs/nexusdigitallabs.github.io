@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     template: '%s — NexusDigitalLabs',
   },
   description:
-    'Free, private tools and guides for freelancers and AI builders — invoices, budgeting, prompts and JSON — plus FreelanceOS to run your business. A software studio that also builds custom projects.',
+    'Free, private tools and guides for freelancers and AI builders — invoices, budgeting, prompts and JSON — plus FreelanceOS to run your business.',
   keywords: [
     'developer tools', 'web utilities', 'prompt optimization', 'token counter',
     'software engineering', 'LLM tools', 'AI prompt optimizer', 'software studio',
@@ -58,14 +58,14 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     title: 'NexusDigitalLabs — Free Tools for Freelancers & AI Builders',
     description:
-      'Free, private tools and guides for freelancers and AI builders — invoices, budgeting, prompts and JSON — plus FreelanceOS to run your business. A software studio that also builds custom projects.',
+      'Free, private tools and guides for freelancers and AI builders — invoices, budgeting, prompts and JSON — plus FreelanceOS to run your business.',
     images: [{ url: DEFAULT_OG_IMAGE, ...DEFAULT_OG_IMAGE_SIZE }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'NexusDigitalLabs — Free Tools for Freelancers & AI Builders',
     description:
-      'Free, private tools and guides for freelancers and AI builders — invoices, budgeting, prompts and JSON — plus FreelanceOS to run your business. A software studio that also builds custom projects.',
+      'Free, private tools and guides for freelancers and AI builders — invoices, budgeting, prompts and JSON — plus FreelanceOS to run your business.',
     images: [DEFAULT_OG_IMAGE],
   },
   applicationName: SITE_NAME,

@@ -6,11 +6,11 @@ import { pageMetadata } from '@/lib/seo';
 export const metadata = pageMetadata({
   title: 'About',
   description:
-    'NexusDigitalLabs is a software studio building free, private tools and guides for freelancers and AI builders, FreelanceOS for running a freelance business, and custom software for clients.',
+    'NexusDigitalLabs is a software studio building free, private tools and guides for freelancers and AI builders, and FreelanceOS for running a freelance business.',
   path: '/about/',
   ogTitle: 'About — NexusDigitalLabs',
   ogDescription:
-    'A software studio building free tools for freelancers and AI builders, FreelanceOS, and custom projects.',
+    'A software studio building free tools for freelancers and AI builders, and FreelanceOS.',
 });
 
 const PRINCIPLES = [
@@ -220,7 +220,6 @@ export default function AboutPage() {
             {[
               { q: 'Who built NexusDigitalLabs?', a: 'NexusDigitalLabs is an independent software project. The tools, articles, and games are built and maintained by developers shipping from the NexusDigitalLabs GitHub organization (github.com/NexusDigitalLabs). We focus on useful, auditable utilities without unnecessary complexity.' },
               { q: 'Are the tools free to use?', a: 'Yes — core tools are free to use with no account required. Optional sign-in unlocks extras such as linking a Fuel Tracker garage to your account. FreelanceOS is free during its beta; paid plans for advanced features may come later, but the core tools stay free.' },
-              { q: 'Do you take on custom projects?', a: 'Yes. Alongside our own products, the studio builds custom web apps, internal tools and AI features for clients. Tell us about your project on the Contact page and we’ll get back to you.' },
               { q: 'Do you collect any user data?', a: 'Most tools process everything in your browser. Fuel Tracker stores vehicles and fill-ups under a sync code you choose (no email required). If you sign in, we store account profile data (email, display name, avatar) via Supabase Auth, optional garage linking, optional game high-score sync, and optional Invoice/Debt cloud drafts you explicitly enable. FreelanceOS stores the business records you enter (clients, projects, invoices, payments, expenses) in your private workspace. Contact form messages are emailed to us via our provider. Analytics (Umami), page counters, and ads (where shown) are disclosed in the Privacy Policy.' },
               { q: 'Can I suggest a tool or feature?', a: 'Yes. Use the Contact page to send a suggestion. We build what we find genuinely useful, so real-world requests from real users carry a lot of weight in what gets prioritised next.' },
               { q: 'How do I report a bug or request a feature?', a: 'Use the Contact page to send us a message. We review every submission and prioritise based on real-world impact and frequency of request.' },

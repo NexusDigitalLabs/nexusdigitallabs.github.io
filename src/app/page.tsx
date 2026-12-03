@@ -9,7 +9,7 @@ import { pageMetadata } from '@/lib/seo';
 export const metadata = pageMetadata({
   title: 'NexusDigitalLabs — Free Tools for Freelancers & AI Builders',
   description:
-    'Free, private tools and guides for freelancers and AI builders — invoices, budgeting, prompts and JSON — plus FreelanceOS to run your business. A software studio that also builds custom projects.',
+    'Free, private tools and guides for freelancers and AI builders — invoices, budgeting, prompts and JSON — plus FreelanceOS to run your business.',
   path: '/',
   absoluteTitle: true,
 });
@@ -58,15 +58,6 @@ export default function HomePage() {
 
           {/* LEFT: Text */}
           <div className="relative z-10">
-            <Link
-              href="/contact/"
-              data-umami-event="studio_contact_click"
-              className="ndl-anim-1 inline-flex items-center gap-2 text-xs font-medium text-blue-400 bg-blue-500/10 border border-blue-500/20 rounded-full px-4 py-1.5 mb-5 sm:mb-7 no-underline hover:bg-blue-500/20 hover:border-blue-500/40 transition-all duration-200"
-            >
-              <span className="w-1.5 h-1.5 bg-blue-400 rounded-full animate-pulse" />
-              Software studio · Open for custom projects
-              <ArrowRight className="w-3 h-3" />
-            </Link>
             <h1 className="ndl-anim-2 text-4xl sm:text-5xl lg:text-[3.8rem] xl:text-[4.2rem] font-light tracking-tight leading-[1.12] mb-5 sm:mb-6">
               Free tools that<br />
               make everyday<br />

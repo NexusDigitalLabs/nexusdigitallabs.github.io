@@ -167,25 +167,6 @@ export const PERSONAL_PROJECT = {
   liveUrl: '/freelanceos/',
 } as const;
 
-export const SERVICES = [
-  {
-    title: 'Android & iOS apps',
-    desc: 'Native Kotlin/Java Android and store-ready iOS — new builds, rewrites, and production maintenance.',
-  },
-  {
-    title: 'Cross-platform mobile',
-    desc: 'React Native / Expo and Capacitor apps that share code with web without sacrificing release quality.',
-  },
-  {
-    title: 'MVP → production',
-    desc: 'Architecture, testing, and Play / App Store shipping — plus tech-lead ownership of delivery cadence.',
-  },
-  {
-    title: 'Full-stack product support',
-    desc: 'APIs and modern web (Next.js, React, Tailwind, Vercel) so mobile and web features land end-to-end.',
-  },
-] as const;
-
 export type Recommendation = {
   name: string;
   title: string;

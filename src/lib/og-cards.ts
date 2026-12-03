@@ -45,7 +45,7 @@ const STATIC_CARDS: Record<string, OgCard> = {
   '/about/': {
     eyebrow: 'About',
     title: 'A software studio building useful, privacy-first tools.',
-    description: 'Free tools and guides for freelancers and AI builders, FreelanceOS — and custom projects for clients.',
+    description: 'Free tools and guides for freelancers and AI builders, plus FreelanceOS.',
     accent: ACCENT_HEX.slate,
   },
   '/contact/': {

@@ -10,7 +10,6 @@ import {
   PROFILE,
   PROOF_STATS,
   FEATURED_RECOMMENDATIONS,
-  SERVICES,
 } from './content';
 
 export const metadata: Metadata = {
@@ -234,18 +233,6 @@ export default function PrivatePortfolioPage() {
           </div>
         </section>
 
-        {/* Services */}
-        <section>
-          <SectionLabel>What I can help with</SectionLabel>
-          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6 list-none p-0 m-0">
-            {SERVICES.map((service) => (
-              <li key={service.title}>
-                <h3 className="text-base font-medium text-[var(--ndl-text)] mb-1.5">{service.title}</h3>
-                <p className="text-base text-slate-400 font-light leading-relaxed">{service.desc}</p>
-              </li>
-            ))}
-          </ul>
-        </section>
 
         {/* Recommendations */}
         <section>
