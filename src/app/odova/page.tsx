@@ -191,12 +191,9 @@ function PlayButton() {
 
 function AppStoreButton() {
   return (
-    <a
-      href={APP_STORE_URL}
-      className="odova-chip inline-flex items-center text-sm font-semibold px-5 h-[53px] rounded-xl no-underline"
-      aria-label="Get Odova on the App Store"
-    >
-      Download on the App Store
+    <a href={APP_STORE_URL} className="inline-block no-underline" aria-label="Get Odova on the App Store">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src="/badges/app-store-badge.svg" alt="Download on the App Store" width={159} height={53} />
     </a>
   );
 }

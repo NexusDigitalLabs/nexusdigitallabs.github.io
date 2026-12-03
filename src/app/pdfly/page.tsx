@@ -171,12 +171,9 @@ export default function PdflyPage() {
             </p>
             <div className="flex flex-wrap items-center gap-4">
               <PlayButton />
-              <a
-                href={APP_STORE_URL}
-                className="pdfly-chip inline-flex items-center text-sm font-semibold px-5 h-[53px] rounded-xl no-underline"
-                aria-label="Get PDFly on the App Store"
-              >
-                Download on the App Store
+              <a href={APP_STORE_URL} className="inline-block no-underline" aria-label="Get PDFly on the App Store">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src="/badges/app-store-badge.svg" alt="Download on the App Store" width={159} height={53} />
               </a>
               <a href="#how-it-works" className="text-sm font-medium text-slate-300 hover:text-white no-underline">
                 See how it works
